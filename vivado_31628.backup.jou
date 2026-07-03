@@ -1,0 +1,15 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Dec 20 15:24:29 2025
+# Process ID: 31628
+# Current directory: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent9052 D:\Digital Logic Design and Experiment\Digital-Logic-Design-and-Experiment\TermProject\TermProject.xpr
+# Log file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/vivado.log
+# Journal file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.xpr}
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1

@@ -1,0 +1,380 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Dec  6 14:15:53 2025
+# Process ID: 19848
+# Current directory: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/synth_1
+# Command line: vivado.exe -log bomb_game_top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bomb_game_top.tcl
+# Log file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/synth_1/bomb_game_top.vds
+# Journal file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source bomb_game_top.tcl -notrace
+Command: synth_design -top bomb_game_top -part xc7s75fgga484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s75'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s75'
+INFO: [Device 21-403] Loading part xc7s75fgga484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 9616
+WARNING: [Synth 8-992] game_clear is already implicitly declared earlier [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:103]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1025.098 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bomb_game_top' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_div_1hz' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/clk_div_1hz.v:5]
+	Parameter CLK_FREQ bound to: 50000000 - type: integer 
+	Parameter TARGET_HZ bound to: 1 - type: integer 
+	Parameter DIV_MAX bound to: 49999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clk_div_1hz' (1#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/clk_div_1hz.v:5]
+INFO: [Synth 8-6157] synthesizing module 'timer_core' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/timer_core.v:1]
+	Parameter CNT_MAX_CS bound to: 250000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_core' (2#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/timer_core.v:1]
+INFO: [Synth 8-6157] synthesizing module 'seven_seg_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/seven_seg_driver.v:1]
+	Parameter SCAN_DIV bound to: 2500 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'seven_seg_driver' (3#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/seven_seg_driver.v:1]
+INFO: [Synth 8-6157] synthesizing module 'rand_lfsr' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/rand_lfsr.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'rand_lfsr' (4#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/rand_lfsr.v:4]
+INFO: [Synth 8-6157] synthesizing module 'game_fsm' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/game_fsm.v:7]
+	Parameter S_IDLE bound to: 4'b0000 
+	Parameter S_INIT bound to: 4'b0001 
+	Parameter S_SHOW bound to: 4'b0010 
+	Parameter S_INPUT bound to: 4'b0011 
+	Parameter S_CHECK bound to: 4'b0100 
+	Parameter S_CORRECT bound to: 4'b0101 
+	Parameter S_WRONG bound to: 4'b0110 
+	Parameter S_PENALTY bound to: 4'b0111 
+	Parameter S_NEXT_ROUND bound to: 4'b1000 
+	Parameter S_CLEAR bound to: 4'b1001 
+	Parameter S_EXPLODE bound to: 4'b1010 
+INFO: [Synth 8-6157] synthesizing module 'round_param' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/round_param.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'round_param' (5#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/round_param.v:4]
+INFO: [Synth 8-6157] synthesizing module 'logic_calc' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_calc.v:9]
+INFO: [Synth 8-6157] synthesizing module 'logic_unit' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_unit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'logic_unit' (6#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_unit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'logic_calc' (7#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_calc.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'game_fsm' (8#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/game_fsm.v:7]
+WARNING: [Synth 8-689] width (1) of port connection 'penalty_value' does not match port width (8) of module 'game_fsm' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:120]
+INFO: [Synth 8-6157] synthesizing module 'piezo_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:1]
+	Parameter CLK_FREQ bound to: 25000000 - type: integer 
+	Parameter NOTE_DO bound to: 523 - type: integer 
+	Parameter NOTE_MI bound to: 659 - type: integer 
+	Parameter NOTE_SOL bound to: 784 - type: integer 
+	Parameter NOTE_HIGH_DO bound to: 1046 - type: integer 
+	Parameter ALARM_FREQ bound to: 3000 - type: integer 
+	Parameter FAIL_FREQ bound to: 200 - type: integer 
+	Parameter TICK_TONE bound to: 1000 - type: integer 
+	Parameter DO_DIV bound to: 23900 - type: integer 
+	Parameter MI_DIV bound to: 18968 - type: integer 
+	Parameter SOL_DIV bound to: 15943 - type: integer 
+	Parameter HIGH_DO_DIV bound to: 11950 - type: integer 
+	Parameter ALARM_DIV bound to: 4166 - type: integer 
+	Parameter FAIL_DIV bound to: 62500 - type: integer 
+	Parameter TICK_DIV bound to: 12500 - type: integer 
+	Parameter SUCCESS_DUR bound to: 15000000 - type: integer 
+	Parameter CLEAR_DUR bound to: 37500000 - type: integer 
+	Parameter FAIL_DUR bound to: 12500000 - type: integer 
+	Parameter TICK_DUR bound to: 1250000 - type: integer 
+	Parameter ALARM_BEAT_DUR bound to: 2500000 - type: integer 
+	Parameter S_IDLE bound to: 3'b000 
+	Parameter S_SUCCESS bound to: 3'b001 
+	Parameter S_FAIL bound to: 3'b010 
+	Parameter S_EXPLODE bound to: 3'b011 
+	Parameter S_GAME_CLEAR bound to: 3'b100 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:70]
+INFO: [Synth 8-6155] done synthesizing module 'piezo_driver' (9#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lcd_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:1]
+	Parameter CNT_MAX bound to: 50000 - type: integer 
+	Parameter S_PWR_DELAY bound to: 6'b000000 
+	Parameter S_INIT_1 bound to: 6'b000001 
+	Parameter S_INIT_2 bound to: 6'b000010 
+	Parameter S_INIT_3 bound to: 6'b000011 
+	Parameter S_INIT_4 bound to: 6'b000100 
+	Parameter S_LINE1_CMD bound to: 6'b001010 
+	Parameter S_LINE1_DATA bound to: 6'b001011 
+	Parameter S_LINE2_CMD bound to: 6'b010100 
+	Parameter S_LINE2_DATA bound to: 6'b010101 
+	Parameter S_IDLE bound to: 6'b011110 
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:54]
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:70]
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:86]
+INFO: [Synth 8-6155] done synthesizing module 'lcd_driver' (10#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'bomb_game_top' (11#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:5]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1025.098 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1025.098 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1025.098 ; gain = 0.000
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1025.098 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/constrs_1/new/TermProject.xdc]
+Finished Parsing XDC File [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/constrs_1/new/TermProject.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/constrs_1/new/TermProject.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/bomb_game_top_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/bomb_game_top_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1041.363 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.005 . Memory (MB): peak = 1041.363 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s75fgga484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'piezo_driver'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'lcd_driver'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  S_IDLE |                              000 |                              000
+            S_GAME_CLEAR |                              001 |                              100
+               S_SUCCESS |                              010 |                              001
+                  S_FAIL |                              011 |                              010
+               S_EXPLODE |                              100 |                              011
+                  iSTATE |                              101 |                              111
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'piezo_driver'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+             S_PWR_DELAY |                       0000000001 |                           000000
+                S_INIT_1 |                       0000000010 |                           000001
+                S_INIT_2 |                       0000000100 |                           000010
+                S_INIT_3 |                       0000001000 |                           000011
+                S_INIT_4 |                       0000010000 |                           000100
+             S_LINE1_CMD |                       0000100000 |                           001010
+            S_LINE1_DATA |                       0001000000 |                           001011
+             S_LINE2_CMD |                       0010000000 |                           010100
+            S_LINE2_DATA |                       0100000000 |                           010101
+                  S_IDLE |                       1000000000 |                           011110
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'lcd_driver'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:10 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 3     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 8     
+	   2 Input    3 Bit       Adders := 3     
++---XORs : 
+	   2 Input      8 Bit         XORs := 1     
+	   2 Input      3 Bit         XORs := 3     
+	   4 Input      1 Bit         XORs := 1     
++---Registers : 
+	               32 Bit    Registers := 3     
+	                8 Bit    Registers := 3     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 6     
+	                3 Bit    Registers := 11    
+	                1 Bit    Registers := 6     
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 11    
+	   6 Input   32 Bit        Muxes := 3     
+	   5 Input   32 Bit        Muxes := 1     
+	   3 Input   15 Bit        Muxes := 1     
+	   6 Input   15 Bit        Muxes := 1     
+	  10 Input   10 Bit        Muxes := 1     
+	   8 Input    8 Bit        Muxes := 1     
+	  10 Input    8 Bit        Muxes := 1     
+	  32 Input    7 Bit        Muxes := 2     
+	   2 Input    7 Bit        Muxes := 2     
+	   2 Input    5 Bit        Muxes := 1     
+	  10 Input    5 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 17    
+	   6 Input    4 Bit        Muxes := 1     
+	  14 Input    4 Bit        Muxes := 1     
+	   8 Input    3 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 16    
+	   6 Input    3 Bit        Muxes := 1     
+	   9 Input    3 Bit        Muxes := 1     
+	  12 Input    3 Bit        Muxes := 2     
+	   5 Input    3 Bit        Muxes := 1     
+	   4 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 26    
+	   5 Input    1 Bit        Muxes := 1     
+	   4 Input    1 Bit        Muxes := 1     
+	   8 Input    1 Bit        Muxes := 1     
+	   7 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 12    
+	  12 Input    1 Bit        Muxes := 10    
+	  10 Input    1 Bit        Muxes := 8     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 140 (col length:80)
+BRAMs: 180 (col length: RAMB18 80 RAMB36 40)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping	Report
++--------------+-----------------+---------------+----------------+
+|Module Name   | RTL Object      | Depth x Width | Implemented As | 
++--------------+-----------------+---------------+----------------+
+|lcd_driver    | send_data       | 32x7          | LUT            | 
+|bomb_game_top | U_LCD/send_data | 32x7          | LUT            | 
++--------------+-----------------+---------------+----------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP and Shift Register Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1041.363 ; gain = 16.266
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:18 ; elapsed = 00:00:20 . Memory (MB): peak = 1056.238 ; gain = 31.141
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |BUFG   |     1|
+|2     |CARRY4 |    96|
+|3     |LUT1   |    17|
+|4     |LUT2   |   152|
+|5     |LUT3   |   135|
+|6     |LUT4   |   203|
+|7     |LUT5   |   129|
+|8     |LUT6   |   182|
+|9     |MUXF7  |     1|
+|10    |FDCE   |   242|
+|11    |FDPE   |     8|
+|12    |IBUF   |    11|
+|13    |OBUF   |    43|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:20 . Memory (MB): peak = 1062.047 ; gain = 20.684
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:22 . Memory (MB): peak = 1062.047 ; gain = 36.949
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1074.070 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 97 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1074.070 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+INFO: [Common 17-83] Releasing license: Synthesis
+45 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:24 ; elapsed = 00:00:26 . Memory (MB): peak = 1074.070 ; gain = 48.973
+INFO: [Common 17-1381] The checkpoint 'D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/synth_1/bomb_game_top.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file bomb_game_top_utilization_synth.rpt -pb bomb_game_top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Sat Dec  6 14:16:23 2025...

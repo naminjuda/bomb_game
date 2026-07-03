@@ -1,0 +1,95 @@
+Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2020.1 (win64) Build 2902540 Wed May 27 19:54:49 MDT 2020
+| Date         : Sat Dec  6 14:17:03 2025
+| Host         : yjgram running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file bomb_game_top_control_sets_placed.rpt
+| Design       : bomb_game_top
+| Device       : xc7s75
+------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    17 |
+|    Minimum number of control sets                        |    17 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    46 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    17 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     7 |
+| >= 6 to < 8        |     3 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     3 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               0 |            0 |
+| No           | No                    | Yes                    |             104 |           42 |
+| No           | Yes                   | No                     |               0 |            0 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |             146 |           55 |
+| Yes          | Yes                   | No                     |               0 |            0 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+-----------------------------------+------------------+------------------+----------------+--------------+
+|  Clock Signal  |           Enable Signal           | Set/Reset Signal | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+-----------------------------------+------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | U_TIMER/cs_10[3]_i_1_n_0          | btn_reset_IBUF   |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | U_TIMER/sec_10[3]_i_1_n_0         | btn_reset_IBUF   |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | U_TIMER/cs_1[3]_i_1_n_0           | btn_reset_IBUF   |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | U_FSM/show_step[3]_i_1_n_0        | btn_reset_IBUF   |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | U_FSM/E[0]                        | btn_reset_IBUF   |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG | U_FSM/state[3]_i_1_n_0            | btn_reset_IBUF   |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | U_LCD/char_idx[4]_i_1_n_0         | btn_reset_IBUF   |                2 |              5 |         2.50 |
+|  clk_IBUF_BUFG | U_FSM/n1                          | btn_reset_IBUF   |                1 |              6 |         6.00 |
+|  clk_IBUF_BUFG | U_FSM/n2                          | btn_reset_IBUF   |                2 |              6 |         3.00 |
+|  clk_IBUF_BUFG | U_FSM/n0                          | btn_reset_IBUF   |                3 |              6 |         2.00 |
+|  clk_IBUF_BUFG | U_FSM/prev_dip                    | btn_reset_IBUF   |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | U_FSM/state_reg[1]_0[0]           | btn_reset_IBUF   |                3 |              8 |         2.67 |
+|  clk_IBUF_BUFG | U_LCD/lcd_rs_i_1_n_0              | btn_reset_IBUF   |                5 |              9 |         1.80 |
+|  clk_IBUF_BUFG | U_LCD/FSM_onehot_state[9]_i_1_n_0 | btn_reset_IBUF   |                2 |             10 |         5.00 |
+|  clk_IBUF_BUFG | U_PIEZO/dur_cnt                   | btn_reset_IBUF   |               13 |             32 |         2.46 |
+|  clk_IBUF_BUFG | U_PIEZO/cnt                       | btn_reset_IBUF   |               10 |             32 |         3.20 |
+|  clk_IBUF_BUFG |                                   | btn_reset_IBUF   |               42 |            104 |         2.48 |
++----------------+-----------------------------------+------------------+------------------+----------------+--------------+
+
+

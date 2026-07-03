@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Dec  6 14:17:38 2025
+# Process ID: 1088
+# Current directory: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/impl_1
+# Command line: vivado.exe -log bomb_game_top.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source bomb_game_top.tcl -notrace
+# Log file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/impl_1/bomb_game_top.vdi
+# Journal file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source bomb_game_top.tcl -notrace

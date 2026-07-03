@@ -1,0 +1,145 @@
+#-----------------------------------------------------------
+# Vivado v2020.1 (64-bit)
+# SW Build 2902540 on Wed May 27 19:54:49 MDT 2020
+# IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+# Start of session at: Sat Dec 20 15:24:29 2025
+# Process ID: 31628
+# Current directory: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent9052 D:\Digital Logic Design and Experiment\Digital-Logic-Design-and-Experiment\TermProject\TermProject.xpr
+# Log file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/vivado.log
+# Journal file: D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.xpr}
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject'
+Scanning sources...
+Finished scanning sources
+WARNING: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/sources_1'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.1/data/ip'.
+open_project: Time (s): cpu = 00:00:14 ; elapsed = 00:00:11 . Memory (MB): peak = 1016.508 ; gain = 0.000
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7s75fgga484-1
+Top: bomb_game_top
+INFO: [Device 21-403] Loading part xc7s75fgga484-1
+WARNING: [Synth 8-992] game_clear is already implicitly declared earlier [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:103]
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1378.766 ; gain = 237.543
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'bomb_game_top' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_div_1hz' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/clk_div_1hz.v:5]
+	Parameter CLK_FREQ bound to: 50000000 - type: integer 
+	Parameter TARGET_HZ bound to: 1 - type: integer 
+	Parameter DIV_MAX bound to: 49999999 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'clk_div_1hz' (1#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/clk_div_1hz.v:5]
+INFO: [Synth 8-6157] synthesizing module 'timer_core' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/timer_core.v:1]
+	Parameter CNT_MAX_CS bound to: 250000 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'timer_core' (2#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/timer_core.v:1]
+INFO: [Synth 8-6157] synthesizing module 'seven_seg_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/seven_seg_driver.v:1]
+	Parameter SCAN_DIV bound to: 2500 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'seven_seg_driver' (3#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/seven_seg_driver.v:1]
+INFO: [Synth 8-6157] synthesizing module 'rand_lfsr' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/rand_lfsr.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'rand_lfsr' (4#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/rand_lfsr.v:4]
+INFO: [Synth 8-6157] synthesizing module 'game_fsm' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/game_fsm.v:7]
+	Parameter S_IDLE bound to: 4'b0000 
+	Parameter S_INIT bound to: 4'b0001 
+	Parameter S_SHOW bound to: 4'b0010 
+	Parameter S_INPUT bound to: 4'b0011 
+	Parameter S_CHECK bound to: 4'b0100 
+	Parameter S_CORRECT bound to: 4'b0101 
+	Parameter S_WRONG bound to: 4'b0110 
+	Parameter S_PENALTY bound to: 4'b0111 
+	Parameter S_NEXT_ROUND bound to: 4'b1000 
+	Parameter S_CLEAR bound to: 4'b1001 
+	Parameter S_EXPLODE bound to: 4'b1010 
+INFO: [Synth 8-6157] synthesizing module 'round_param' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/round_param.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'round_param' (5#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/round_param.v:4]
+INFO: [Synth 8-6157] synthesizing module 'logic_calc' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_calc.v:9]
+INFO: [Synth 8-6157] synthesizing module 'logic_unit' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_unit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'logic_unit' (6#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_unit.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'logic_calc' (7#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/logic_calc.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'game_fsm' (8#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/game_fsm.v:7]
+WARNING: [Synth 8-689] width (1) of port connection 'penalty_value' does not match port width (8) of module 'game_fsm' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:120]
+INFO: [Synth 8-6157] synthesizing module 'piezo_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:1]
+	Parameter CLK_FREQ bound to: 25000000 - type: integer 
+	Parameter NOTE_DO bound to: 523 - type: integer 
+	Parameter NOTE_MI bound to: 659 - type: integer 
+	Parameter NOTE_SOL bound to: 784 - type: integer 
+	Parameter NOTE_HIGH_DO bound to: 1046 - type: integer 
+	Parameter ALARM_FREQ bound to: 3000 - type: integer 
+	Parameter FAIL_FREQ bound to: 200 - type: integer 
+	Parameter TICK_TONE bound to: 1000 - type: integer 
+	Parameter DO_DIV bound to: 23900 - type: integer 
+	Parameter MI_DIV bound to: 18968 - type: integer 
+	Parameter SOL_DIV bound to: 15943 - type: integer 
+	Parameter HIGH_DO_DIV bound to: 11950 - type: integer 
+	Parameter ALARM_DIV bound to: 4166 - type: integer 
+	Parameter FAIL_DIV bound to: 62500 - type: integer 
+	Parameter TICK_DIV bound to: 12500 - type: integer 
+	Parameter SUCCESS_DUR bound to: 15000000 - type: integer 
+	Parameter CLEAR_DUR bound to: 37500000 - type: integer 
+	Parameter FAIL_DUR bound to: 12500000 - type: integer 
+	Parameter TICK_DUR bound to: 1250000 - type: integer 
+	Parameter ALARM_BEAT_DUR bound to: 2500000 - type: integer 
+	Parameter S_IDLE bound to: 3'b000 
+	Parameter S_SUCCESS bound to: 3'b001 
+	Parameter S_FAIL bound to: 3'b010 
+	Parameter S_EXPLODE bound to: 3'b011 
+	Parameter S_GAME_CLEAR bound to: 3'b100 
+INFO: [Synth 8-155] case statement is not full and has no default [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:70]
+INFO: [Synth 8-6155] done synthesizing module 'piezo_driver' (9#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/piezo_driver.v:1]
+INFO: [Synth 8-6157] synthesizing module 'lcd_driver' [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:1]
+	Parameter CNT_MAX bound to: 50000 - type: integer 
+	Parameter S_PWR_DELAY bound to: 6'b000000 
+	Parameter S_INIT_1 bound to: 6'b000001 
+	Parameter S_INIT_2 bound to: 6'b000010 
+	Parameter S_INIT_3 bound to: 6'b000011 
+	Parameter S_INIT_4 bound to: 6'b000100 
+	Parameter S_LINE1_CMD bound to: 6'b001010 
+	Parameter S_LINE1_DATA bound to: 6'b001011 
+	Parameter S_LINE2_CMD bound to: 6'b010100 
+	Parameter S_LINE2_DATA bound to: 6'b010101 
+	Parameter S_IDLE bound to: 6'b011110 
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:54]
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:70]
+INFO: [Synth 8-226] default block is never used [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:86]
+INFO: [Synth 8-6155] done synthesizing module 'lcd_driver' (10#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/lcd_driver.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'bomb_game_top' (11#1) [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/bomb_game_top.v:5]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1438.125 ; gain = 296.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1438.125 ; gain = 296.902
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 1438.125 ; gain = 296.902
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.010 . Memory (MB): peak = 1438.125 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-141] Inserted 1 OBUFs to IO ports without IO buffers.
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/constrs_1/new/TermProject.xdc]
+Finished Parsing XDC File [D:/Digital Logic Design and Experiment/Digital-Logic-Design-and-Experiment/TermProject/TermProject.srcs/constrs_1/new/TermProject.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.001 . Memory (MB): peak = 1562.855 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 1571.676 ; gain = 430.453
+31 Infos, 2 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:14 ; elapsed = 00:00:22 . Memory (MB): peak = 1571.676 ; gain = 555.168
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Dec 20 15:45:35 2025...
